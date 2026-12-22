@@ -1,0 +1,48 @@
+@use "sass:map";
+@use "variables" as *;
+@forward "variables";
+
+// Медіа-міксин: @include respond-to(mobile) { ... }
+@mixin respond-to($name) {
+  @if map.has-key($breakpoints, $name) {
+    @media (max-width: map.get($breakpoints, $name)) {
+      @content;
+    }
+  } @else {
+    @error "Невідомий брейкпоінт: `#{$name}`. Доступні: #{map.keys($breakpoints)}.";
+  }
+}
+
+// Малий підпис великими літерами (меню, кнопка)
+@mixin label($size: 0.6875rem) {
+  font-size: $size;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+// Вертикальні відступи секції (на мобільних зменшуються)
+@mixin section-padding($top, $bottom: $top, $mobile-top: $top, $mobile-bottom: $bottom) {
+  padding: $top 0 $bottom;
+
+  @include respond-to(mobile) {
+    padding: $mobile-top 0 $mobile-bottom;
+  }
+}
+
+// Центрування вмісту в сітці
+@mixin center-grid {
+  display: grid;
+  place-items: center;
+}
+
+// Квадрат / коло заданого розміру
+@mixin size($width, $height: $width) {
+  width: $width;
+  height: $height;
+}
+
+// Абсолютне розтягування на весь батьківський блок
+@mixin cover {
+  position: absolute;
+  inset: 0;
+}

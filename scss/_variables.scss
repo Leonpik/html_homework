@@ -1,0 +1,23 @@
+// Кольори
+$blue: #335478;
+$bg-gray: #eceef0;
+$bg-light: #f8f8f8;
+$text: #000;
+$muted: #6b6b6b;
+$white: #fff;
+$overlay: rgba(0, 0, 0, 0.45);
+
+// Типографіка
+$font-family: "Roboto", Arial, sans-serif;
+
+// Розміри
+$min-width: 375px;
+$container-width: 56.25rem;
+$container-wide: 67rem;
+$narrow-width: 35rem;
+
+// Брейкпоінти (max-width)
+$breakpoints: (
+  tablet: 900px,
+  mobile: 600px,
+);

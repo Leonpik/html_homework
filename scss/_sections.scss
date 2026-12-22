@@ -1,0 +1,63 @@
+@use "mixins" as *;
+
+// Hero
+.hero {
+  background: $bg-gray;
+  @include section-padding(3rem, 6.875rem, 2rem, 3.5rem);
+
+  &__content {
+    margin-top: 5rem;
+    max-width: 26.25rem;
+
+    h1 {
+      margin-bottom: 1.5rem;
+    }
+
+    p {
+      margin-bottom: 2.25rem;
+    }
+
+    @include respond-to(mobile) {
+      margin-top: 3rem;
+      max-width: none;
+
+      p {
+        margin-bottom: 1.75rem;
+      }
+    }
+  }
+}
+
+// About
+.about {
+  background: $bg-light;
+  @include section-padding(4rem, $mobile-top: 2.75rem, $mobile-bottom: 2.75rem);
+}
+
+// Process
+.process {
+  background: $bg-gray;
+  @include section-padding(4rem, 3.5rem, 2.75rem, 2.5rem);
+
+  .container {
+    max-width: $container-wide;
+  }
+}
+
+// Footer
+.footer {
+  background: $blue;
+  color: $white;
+  padding: 1.75rem 0;
+
+  &__name {
+    font-size: 0.8125rem;
+    font-weight: 500;
+    color: $white;
+  }
+
+  &__copy {
+    font-size: 0.625rem;
+    color: rgba($white, 0.85);
+  }
+}

@@ -1,0 +1,77 @@
+@use "mixins" as *;
+
+// Reset
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+// Типографіка
+body {
+  min-width: $min-width;
+  font-family: $font-family;
+  color: $text;
+  line-height: 1.5;
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: 500;
+  line-height: 1.2;
+
+  @include respond-to(mobile) {
+    font-size: 1.625rem;
+  }
+}
+
+h2 {
+  font-size: 1.375rem;
+  font-weight: 500;
+  margin-bottom: 1.25rem;
+
+  @include respond-to(mobile) {
+    font-size: 1.25rem;
+  }
+}
+
+p {
+  font-size: 0.8125rem;
+  color: $muted;
+
+  @include respond-to(mobile) {
+    font-size: 0.875rem;
+  }
+}
+
+// Контейнер
+.container {
+  width: 100%;
+  max-width: $container-width;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+
+  @include respond-to(mobile) {
+    padding: 0 1rem;
+  }
+}
+
+.narrow {
+  max-width: $narrow-width;
+  margin: 0 auto;
+  text-align: center;
+}
