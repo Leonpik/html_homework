@@ -137,26 +137,13 @@
         <h2 id="gallery-title">Галерея</h2>
 
         <div class="slider">
-          <input class="visually-hidden" type="radio" name="slide" id="slide-1" checked>
-          <input class="visually-hidden" type="radio" name="slide" id="slide-2">
-          <input class="visually-hidden" type="radio" name="slide" id="slide-3">
-          <input class="visually-hidden" type="radio" name="slide" id="slide-4">
-
-          <div class="slider__viewport">
-            <ul class="slider__track">
-              <li><img src="images/slide-1.jpg" width="600" height="900" alt="Світанок над горами"></li>
-              <li><img src="images/slide-2.jpg" width="600" height="900" alt="Вечірні гори в синіх тонах"></li>
-              <li><img src="images/slide-3.jpg" width="600" height="900" alt="Рожевий захід сонця над хребтом"></li>
-              <li><img src="images/slide-4.jpg" width="600" height="900" alt="Зелені пагорби в ранковому світлі"></li>
-            </ul>
-          </div>
-
-          <div class="slider__dots">
-            <label for="slide-1"><span class="visually-hidden">Слайд 1</span></label>
-            <label for="slide-2"><span class="visually-hidden">Слайд 2</span></label>
-            <label for="slide-3"><span class="visually-hidden">Слайд 3</span></label>
-            <label for="slide-4"><span class="visually-hidden">Слайд 4</span></label>
-          </div>
+          <ul class="slider__track" tabindex="0" aria-label="Гортайте">
+            <li><img src="images/slide-1.jpg" width="600" height="900" alt="Світанок над горами"></li>
+            <li><img src="images/slide-2.jpg" width="600" height="900" alt="Вечірні гори в синіх тонах"></li>
+            <li><img src="images/slide-3.jpg" width="600" height="900" alt="Рожевий захід сонця над хребтом"></li>
+            <li><img src="images/slide-4.jpg" width="600" height="900" alt="Зелені пагорби в ранковому світлі"></li>
+          </ul>
+          <p class="note slider__hint">Гортайте свайпом або смужкою прокрутки</p>
         </div>
       </aside>
 
@@ -192,5 +179,6 @@
       </footer>
 
     </div>
+
   </body>
 </html>

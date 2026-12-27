@@ -230,76 +230,45 @@ p {
   margin: 0 auto;
 }
 
-.slider__viewport {
-  overflow: hidden;
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-}
-
 .slider__track {
   display: flex;
   margin: 0;
   padding: 0;
   list-style: none;
-  transition: transform 0.4s ease;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: var(--accent) var(--border);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.slider__track:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
 }
 
 .slider__track li {
   flex: 0 0 100%;
+  scroll-snap-align: center;
 }
 
 .slider__track img {
   width: 100%;
   aspect-ratio: 2 / 3;
   object-fit: cover;
+  user-select: none;
 }
 
-#slide-2:checked ~ .slider__viewport .slider__track { transform: translateX(-100%); }
-#slide-3:checked ~ .slider__viewport .slider__track { transform: translateX(-200%); }
-#slide-4:checked ~ .slider__viewport .slider__track { transform: translateX(-300%); }
-
-.slider__dots {
-  display: flex;
-  justify-content: center;
-  gap: 0.25rem;
-  margin-top: 0.5rem;
-}
-
-.slider__dots label {
-  display: grid;
-  place-items: center;
-  width: 1.75rem;
-  height: 1.75rem;
-  border-radius: 50%;
-  cursor: pointer;
-}
-
-.slider__dots label::before {
-  content: "";
-  width: 0.75rem;
-  height: 0.75rem;
-  border-radius: 50%;
-  background: var(--border);
-}
-
-#slide-1:checked ~ .slider__dots label[for="slide-1"]::before,
-#slide-2:checked ~ .slider__dots label[for="slide-2"]::before,
-#slide-3:checked ~ .slider__dots label[for="slide-3"]::before,
-#slide-4:checked ~ .slider__dots label[for="slide-4"]::before {
-  background: var(--accent);
-}
-
-#slide-1:focus-visible ~ .slider__dots label[for="slide-1"],
-#slide-2:focus-visible ~ .slider__dots label[for="slide-2"],
-#slide-3:focus-visible ~ .slider__dots label[for="slide-3"],
-#slide-4:focus-visible ~ .slider__dots label[for="slide-4"] {
-  outline: 3px solid var(--accent);
-  outline-offset: 1px;
+.slider__hint {
+  margin: 0.25rem 0 0;
+  text-align: center;
 }
 
 @media (prefers-reduced-motion: reduce) {
   .slider__track {
-    transition: none;
+    scroll-behavior: auto;
   }
 }
 
