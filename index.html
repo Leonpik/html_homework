@@ -1,99 +1,196 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uk">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Design and Layout — Ostap Ivanenko</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Горизонт — клуб мандрівників</title>
+    <link rel="stylesheet" href="style.css">
   </head>
   <body>
-    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-      <symbol id="icon-project" viewBox="0 0 40 40">
-        <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round">
-          <path d="M8 6h18l6 6v22H8z" />
-          <path d="M26 6v6h6" />
-          <path d="M12 28l5-6 4 4 3-3 4 5" />
-          <circle cx="16" cy="16" r="2" />
-          <path d="M4 10v28h24" />
-        </g>
-      </symbol>
-    </svg>
+    <div class="page">
 
-    <header class="hero" id="home">
-      <div class="container">
-        <nav class="nav">
-          <a href="#home" class="active">Home</a>
-          <a href="#about">About</a>
-          <a href="#works">Works</a>
-          <a href="#process">Process</a>
-          <a href="#contacts">Contacts</a>
+      <!-- HEADER -->
+      <header class="page__header header">
+        <a class="logo" href="#">Горизонт</a>
+
+        <nav aria-label="Головне меню">
+          <ul class="menu">
+            <li><a href="#">Головна</a></li>
+            <li class="has-submenu">
+              <a href="#">Маршрути</a>
+              <ul class="submenu">
+                <li><a href="#">Карпати</a></li>
+                <li><a href="#">Полісся</a></li>
+                <li><a href="#">Мандрівки містами</a></li>
+              </ul>
+            </li>
+            <li class="has-submenu">
+              <a href="#">Спорядження</a>
+              <ul class="submenu">
+                <li><a href="#">Намети</a></li>
+                <li><a href="#">Рюкзаки</a></li>
+                <li><a href="#">Одяг</a></li>
+              </ul>
+            </li>
+            <li><a href="#contact">Контакти</a></li>
+          </ul>
         </nav>
+      </header>
 
-        <div class="hero__content">
-          <h1>Design and Layout</h1>
-          <p>
-            Lorem Ipsum is a placeholder text commonly used in printing and web
-            design. Lorem Ipsum has been the standard dummy text for Latin
-            scripts since the 16th century.
-          </p>
-          <a href="#contacts" class="btn">Write to me</a>
-        </div>
-      </div>
-    </header>
-
-    <section class="about" id="about">
-      <div class="container narrow">
-        <h2>About Me</h2>
-        <p>
-          Lorem Ipsum is a placeholder text commonly used in printing and web
-          design. Lorem Ipsum has been the standard dummy text for Latin
-          scripts since the 16th century.
+      <!-- MAIN -->
+      <main class="page__main">
+        <h1>Вітаємо в клубі мандрівників</h1>
+        <p class="lead">
+          Ми разом ходимо в походи, ділимося досвідом і знаходимо нові маршрути
+          для вихідних та відпусток. Нижче відповіді на запитання, які нам
+          ставлять найчастіше.
         </p>
-      </div>
-    </section>
 
-    <section class="stats" id="works">
-      <div class="container">
-        <ul class="stats__list">
-          <li><svg class="icon"><use href="#icon-project" /></svg><div><strong>40+</strong><span>projects</span></div></li>
-          <li><svg class="icon"><use href="#icon-project" /></svg><div><strong>40+</strong><span>projects</span></div></li>
-          <li><svg class="icon"><use href="#icon-project" /></svg><div><strong>40+</strong><span>projects</span></div></li>
-          <li><svg class="icon"><use href="#icon-project" /></svg><div><strong>40+</strong><span>projects</span></div></li>
-          <li><svg class="icon"><use href="#icon-project" /></svg><div><strong>40+</strong><span>projects</span></div></li>
-          <li><svg class="icon"><use href="#icon-project" /></svg><div><strong>40+</strong><span>projects</span></div></li>
+        <section class="accordion" aria-labelledby="faq-title">
+          <h2 id="faq-title">Часті запитання</h2>
+
+          <details name="faq" open>
+            <summary>Як долучитися до клубу?</summary>
+            <p>
+              Заповніть форму внизу сторінки або приходьте на найближчу зустріч.
+              Членський внесок не потрібен, достатньо бажання подорожувати.
+            </p>
+          </details>
+
+          <details name="faq">
+            <summary>Чи потрібен досвід походів?</summary>
+            <p>
+              Ні. Для новачків ми організовуємо прості одноденні маршрути,
+              а досвідчені учасники допомагають із вибором спорядження.
+            </p>
+          </details>
+
+          <details name="faq">
+            <summary>Яке спорядження брати з собою?</summary>
+            <p>
+              Зручне взуття, рюкзак на 20–30 літрів, дощовик, воду та перекус.
+              Повний список ми надсилаємо перед кожним виходом.
+            </p>
+          </details>
+
+          <details name="faq">
+            <summary>Що, якщо погода зіпсується?</summary>
+            <p>
+              За добу до виходу ми перевіряємо прогноз. Якщо він небезпечний,
+              маршрут переносять або замінюють на безпечніший.
+            </p>
+          </details>
+        </section>
+
+        <section id="contact" aria-labelledby="form-title">
+          <h2 id="form-title">Напишіть нам</h2>
+          <p class="note">Поля, позначені зірочкою (*), обов’язкові для заповнення.</p>
+
+          <form class="form" action="#" method="post">
+            <div class="form__row">
+              <div class="form__field">
+                <label for="name">Ім’я *</label>
+                <input type="text" id="name" name="name" autocomplete="name" required>
+              </div>
+              <div class="form__field">
+                <label for="email">Електронна пошта *</label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+              </div>
+            </div>
+
+            <div class="form__row">
+              <div class="form__field">
+                <label for="phone">Телефон</label>
+                <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="+380 00 000 00 00">
+              </div>
+              <div class="form__field">
+                <label for="topic">Тема звернення *</label>
+                <select id="topic" name="topic" required>
+                  <option value="">Оберіть тему</option>
+                  <option value="join">Хочу долучитися</option>
+                  <option value="route">Пропоную маршрут</option>
+                  <option value="other">Інше</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form__field">
+              <label for="message">Повідомлення *</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+
+            <div class="form__check">
+              <input type="checkbox" id="consent" name="consent" required>
+              <label for="consent">Погоджуюся на обробку моїх даних *</label>
+            </div>
+
+            <div class="form__buttons">
+              <button type="submit" class="btn btn--primary">Надіслати</button>
+              <button type="reset" class="btn btn--secondary">Очистити</button>
+            </div>
+          </form>
+        </section>
+      </main>
+
+      <!-- LEFT -->
+      <aside class="page__left" aria-labelledby="gallery-title">
+        <h2 id="gallery-title">Галерея</h2>
+
+        <div class="slider">
+          <input class="visually-hidden" type="radio" name="slide" id="slide-1" checked>
+          <input class="visually-hidden" type="radio" name="slide" id="slide-2">
+          <input class="visually-hidden" type="radio" name="slide" id="slide-3">
+          <input class="visually-hidden" type="radio" name="slide" id="slide-4">
+
+          <div class="slider__viewport">
+            <ul class="slider__track">
+              <li><img src="images/slide-1.jpg" width="600" height="900" alt="Світанок над горами"></li>
+              <li><img src="images/slide-2.jpg" width="600" height="900" alt="Вечірні гори в синіх тонах"></li>
+              <li><img src="images/slide-3.jpg" width="600" height="900" alt="Рожевий захід сонця над хребтом"></li>
+              <li><img src="images/slide-4.jpg" width="600" height="900" alt="Зелені пагорби в ранковому світлі"></li>
+            </ul>
+          </div>
+
+          <div class="slider__dots">
+            <label for="slide-1"><span class="visually-hidden">Слайд 1</span></label>
+            <label for="slide-2"><span class="visually-hidden">Слайд 2</span></label>
+            <label for="slide-3"><span class="visually-hidden">Слайд 3</span></label>
+            <label for="slide-4"><span class="visually-hidden">Слайд 4</span></label>
+          </div>
+        </div>
+      </aside>
+
+      <!-- RIGHT -->
+      <aside class="page__right" aria-labelledby="events-title">
+        <h2 id="events-title">Найближчі події</h2>
+        <ul class="list">
+          <li><strong>12 січня</strong><br>Зимовий вихід у Карпати</li>
+          <li><strong>26 січня</strong><br>Зустріч клубу та обмін досвідом</li>
+          <li><strong>9 лютого</strong><br>Лекція про безпеку в горах</li>
         </ul>
-      </div>
-    </section>
 
-    <section class="process" id="process">
-      <div class="container">
-        <div class="narrow">
-          <h2>How I Work</h2>
-          <p>
-            Lorem Ipsum is a placeholder text commonly used in printing and web
-            design. Lorem Ipsum has been the standard dummy text for Latin
-            scripts since the 16th century.
-          </p>
-        </div>
+        <h2>Корисні посилання</h2>
+        <ul class="list">
+          <li><a href="#">Список спорядження</a></li>
+          <li><a href="#">Карти маршрутів</a></li>
+          <li><a href="#">Правила безпеки</a></li>
+        </ul>
+      </aside>
 
-        <div class="video">
-          <img class="video__img" src="video.jpg" alt="Video preview" />
-          <button class="video__play" type="button" aria-label="Play video">
-            <svg viewBox="0 0 24 24" width="28" height="28"><path d="M8 5v14l11-7z" fill="currentColor" /></svg>
-          </button>
-        </div>
-      </div>
-    </section>
+      <!-- FOOTER -->
+      <footer class="page__footer footer">
+        <p>© 2026 Клуб мандрівників «Горизонт»</p>
+        <address>
+          Київ, вул. Прикладна, 1<br>
+          <a href="mailto:hello@example.com">hello@example.com</a>
+        </address>
+        <ul class="footer__links">
+          <li><a href="#">Telegram</a></li>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">YouTube</a></li>
+        </ul>
+      </footer>
 
-    <footer class="footer" id="contacts">
-      <div class="container">
-        <p class="footer__name">Leon Pikalov</p>
-        <p class="footer__copy">&copy; 2026. All rights reserved.</p>
-      </div>
-    </footer>
-
+    </div>
   </body>
 </html>
