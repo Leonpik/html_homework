@@ -274,13 +274,6 @@ p {
 
 /* ---------- Main: вступ і акордеон ---------- */
 
-.lead {
-  color: var(--muted);
-}
-
-.accordion {
-  margin-bottom: 2rem;
-}
 
 .accordion details {
   margin-bottom: 0.5rem;
@@ -325,7 +318,11 @@ p {
   outline-offset: 2px;
 }
 
-.accordion details p {
+.accordion__body {
+  padding: 0.75rem 1rem 1rem;
+}
+
+.accordion details > p {
   margin: 0;
   padding: 0.75rem 1rem 1rem;
 }

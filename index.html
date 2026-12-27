@@ -40,24 +40,26 @@
       <!-- MAIN -->
       <main class="page__main">
         <h1>Вітаємо в клубі мандрівників</h1>
-        <p class="lead">
-          Ми разом ходимо в походи, ділимося досвідом і знаходимо нові маршрути
-          для вихідних та відпусток. Нижче відповіді на запитання, які нам
-          ставлять найчастіше.
-        </p>
 
-        <section class="accordion" aria-labelledby="faq-title">
-          <h2 id="faq-title">Часті запитання</h2>
-
-          <details name="faq" open>
-            <summary>Як долучитися до клубу?</summary>
+        <div class="accordion">
+          <details name="main" open>
+            <summary>Про клуб</summary>
             <p>
-              Заповніть форму внизу сторінки або приходьте на найближчу зустріч.
-              Членський внесок не потрібен, достатньо бажання подорожувати.
+              Ми разом ходимо в походи, ділимося досвідом і знаходимо нові
+              маршрути для вихідних та відпусток.
             </p>
           </details>
 
-          <details name="faq">
+          <details name="main">
+            <summary>Як долучитися до клубу?</summary>
+            <p>
+              Заповніть форму в останньому розділі або приходьте на найближчу
+              зустріч. Членський внесок не потрібен, достатньо бажання
+              подорожувати.
+            </p>
+          </details>
+
+          <details name="main">
             <summary>Чи потрібен досвід походів?</summary>
             <p>
               Ні. Для новачків ми організовуємо прості одноденні маршрути,
@@ -65,7 +67,7 @@
             </p>
           </details>
 
-          <details name="faq">
+          <details name="main">
             <summary>Яке спорядження брати з собою?</summary>
             <p>
               Зручне взуття, рюкзак на 20–30 літрів, дощовик, воду та перекус.
@@ -73,63 +75,64 @@
             </p>
           </details>
 
-          <details name="faq">
+          <details name="main">
             <summary>Що, якщо погода зіпсується?</summary>
             <p>
               За добу до виходу ми перевіряємо прогноз. Якщо він небезпечний,
               маршрут переносять або замінюють на безпечніший.
             </p>
           </details>
-        </section>
 
-        <section id="contact" aria-labelledby="form-title">
-          <h2 id="form-title">Напишіть нам</h2>
-          <p class="note">Поля, позначені зірочкою (*), обов’язкові для заповнення.</p>
+          <details name="main">
+            <summary>Напишіть нам</summary>
+            <div class="accordion__body">
+              <p class="note">Поля, позначені зірочкою (*), обов’язкові для заповнення.</p>
+              <form class="form" id="contact" action="#" method="post">
+                <div class="form__row">
+                  <div class="form__field">
+                    <label for="name">Ім’я *</label>
+                    <input type="text" id="name" name="name" autocomplete="name" required>
+                  </div>
+                  <div class="form__field">
+                    <label for="email">Електронна пошта *</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+                  </div>
+                </div>
 
-          <form class="form" action="#" method="post">
-            <div class="form__row">
-              <div class="form__field">
-                <label for="name">Ім’я *</label>
-                <input type="text" id="name" name="name" autocomplete="name" required>
-              </div>
-              <div class="form__field">
-                <label for="email">Електронна пошта *</label>
-                <input type="email" id="email" name="email" autocomplete="email" required>
-              </div>
+                <div class="form__row">
+                  <div class="form__field">
+                    <label for="phone">Телефон</label>
+                    <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="+380 00 000 00 00">
+                  </div>
+                  <div class="form__field">
+                    <label for="topic">Тема звернення *</label>
+                    <select id="topic" name="topic" required>
+                      <option value="">Оберіть тему</option>
+                      <option value="join">Хочу долучитися</option>
+                      <option value="route">Пропоную маршрут</option>
+                      <option value="other">Інше</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form__field">
+                  <label for="message">Повідомлення *</label>
+                  <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+
+                <div class="form__check">
+                  <input type="checkbox" id="consent" name="consent" required>
+                  <label for="consent">Погоджуюся на обробку моїх даних *</label>
+                </div>
+
+                <div class="form__buttons">
+                  <button type="submit" class="btn btn--primary">Надіслати</button>
+                  <button type="reset" class="btn btn--secondary">Очистити</button>
+                </div>
+              </form>
             </div>
-
-            <div class="form__row">
-              <div class="form__field">
-                <label for="phone">Телефон</label>
-                <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="+380 00 000 00 00">
-              </div>
-              <div class="form__field">
-                <label for="topic">Тема звернення *</label>
-                <select id="topic" name="topic" required>
-                  <option value="">Оберіть тему</option>
-                  <option value="join">Хочу долучитися</option>
-                  <option value="route">Пропоную маршрут</option>
-                  <option value="other">Інше</option>
-                </select>
-              </div>
-            </div>
-
-            <div class="form__field">
-              <label for="message">Повідомлення *</label>
-              <textarea id="message" name="message" rows="5" required></textarea>
-            </div>
-
-            <div class="form__check">
-              <input type="checkbox" id="consent" name="consent" required>
-              <label for="consent">Погоджуюся на обробку моїх даних *</label>
-            </div>
-
-            <div class="form__buttons">
-              <button type="submit" class="btn btn--primary">Надіслати</button>
-              <button type="reset" class="btn btn--secondary">Очистити</button>
-            </div>
-          </form>
-        </section>
+          </details>
+        </div>
       </main>
 
       <!-- LEFT -->
@@ -137,13 +140,13 @@
         <h2 id="gallery-title">Галерея</h2>
 
         <div class="slider">
-          <ul class="slider__track" tabindex="0" aria-label="Гортайте">
+          <ul class="slider__track" tabindex="0" aria-label="Фотографії, гортайте вліво або вправо">
             <li><img src="images/slide-1.jpg" width="600" height="900" alt="Світанок над горами"></li>
             <li><img src="images/slide-2.jpg" width="600" height="900" alt="Вечірні гори в синіх тонах"></li>
             <li><img src="images/slide-3.jpg" width="600" height="900" alt="Рожевий захід сонця над хребтом"></li>
             <li><img src="images/slide-4.jpg" width="600" height="900" alt="Зелені пагорби в ранковому світлі"></li>
           </ul>
-          <p class="note slider__hint">Гортайте свайпом або смужкою прокрутки</p>
+          <p class="note slider__hint">Гортайте смужкою прокрутки</p>
         </div>
       </aside>
 
